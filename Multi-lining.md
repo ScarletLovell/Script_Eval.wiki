@@ -12,6 +12,7 @@ This is how the chat should look: <br/>
 ```
 
 Sweet! We created our function!
+
 ## But it looks like we missed a quote <br/>
 First, before we can fix it, we need to know what line to fix, to do this use `view` <br/>
 ```++view```
@@ -24,11 +25,18 @@ This should show up as follows:
 ```
 
 We now know that our error is on line 2. Lets edit it. <br/>
-To edit a line, we need to use `edit`:
+To edit a line, we need to use `edit`
 
-```edit 2 %client.sendMessage("Hello!");```
+```++edit 2 %client.sendMessage("Hello!");```
 
-Now our line is fixed!
+Now our line is fixed! <br/>
+When we use `view` again it should show up as:
+```CSharp
+1: function serverCmdHey(%client) {
+2: %client.sendMessage("Hello!");
+3: }
+```
+
 ## Now to end the multi-lining
 We can do this by using either `cancel` or `end` <br/>
 `cancel` will cancel everything you just did, and `end` will evaluate what you just did.
